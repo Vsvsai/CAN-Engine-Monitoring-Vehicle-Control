@@ -1,0 +1,53 @@
+Dependencies for Project 'main', Target 'Target 1': (DO NOT MODIFY !)
+F (.\Startup.s)(0x532C14EA)(--cpu ARM7TDMI --pd "__EVAL SETA 1" -g --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips--list .\startup.lst --xref -o .\startup.o --depend .\startup.d)
+F (.\CAN.c)(0x6B226F9C)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips-o .\can.o --omf_browse .\can.crf --depend .\can.d)
+I (CAN.h)(0x6B226F9E)
+I (C:\Keil_ARM\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (types.h)(0x6B226FAD)
+I (CAN_defines.h)(0x6B226F9F)
+F (.\dashboard.c)(0x6B226F9F)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips-o .\dashboard.o --omf_browse .\dashboard.crf --depend .\dashboard.d)
+I (dashboard.h)(0x6B226FA1)
+I (types.h)(0x6B226FAD)
+I (LCD.h)(0x6B226FA7)
+I (C:\Keil_ARM\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (delays.h)(0x6B226FA3)
+I (CAN_defines.h)(0x6B226F9F)
+F (.\delays.c)(0x6B226FA1)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips-o .\delays.o --omf_browse .\delays.crf --depend .\delays.d)
+I (delays.h)(0x6B226FA3)
+I (types.h)(0x6B226FAD)
+F (.\DS18B20.c)(0x6B226FA4)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips-o .\ds18b20.o --omf_browse .\ds18b20.crf --depend .\ds18b20.d)
+I (DS18B20.h)(0x6B226FA5)
+I (C:\Keil_ARM\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (types.h)(0x6B226FAD)
+I (delays.h)(0x6B226FA3)
+F (.\EINT.c)(0x6B226FA6)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips-o .\eint.o --omf_browse .\eint.crf --depend .\eint.d)
+I (EINT.h)(0x6B226FA7)
+I (C:\Keil_ARM\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (types.h)(0x6B226FAD)
+I (delays.h)(0x6B226FA3)
+F (.\LCD_functions.c)(0x6B226FA8)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips-o .\lcd_functions.o --omf_browse .\lcd_functions.crf --depend .\lcd_functions.d)
+I (LCD.h)(0x6B226FA7)
+I (C:\Keil_ARM\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (types.h)(0x6B226FAD)
+I (delays.h)(0x6B226FA3)
+F (.\MAIN_NODE.c)(0x6B226FAB)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips-o .\main_node.o --omf_browse .\main_node.crf --depend .\main_node.d)
+I (C:\Keil_ARM\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (types.h)(0x6B226FAD)
+I (delays.h)(0x6B226FA3)
+I (LCD.h)(0x6B226FA7)
+I (DS18B20.h)(0x6B226FA5)
+I (CAN.h)(0x6B226F9E)
+I (CAN_defines.h)(0x6B226F9F)
+I (dashboard.h)(0x6B226FA1)
+I (EINT.h)(0x6B226FA7)
+I (project_functions.h)(0x6B226FAD)
+F (.\project_functions.c)(0x6B226FAC)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips-o .\project_functions.o --omf_browse .\project_functions.crf --depend .\project_functions.d)
+I (project_functions.h)(0x6B226FAD)
+I (types.h)(0x6B226FAD)
+I (CAN.h)(0x6B226F9E)
+I (C:\Keil_ARM\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (CAN_defines.h)(0x6B226F9F)
+I (dashboard.h)(0x6B226FA1)
+I (LCD.h)(0x6B226FA7)
+I (delays.h)(0x6B226FA3)
+I (EINT.h)(0x6B226FA7)

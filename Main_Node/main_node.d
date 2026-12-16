@@ -1,0 +1,11 @@
+.\main_node.o: MAIN_NODE.c
+.\main_node.o: C:\Keil_ARM\ARM\Inc\Philips\lpc21xx.h
+.\main_node.o: types.h
+.\main_node.o: delays.h
+.\main_node.o: LCD.h
+.\main_node.o: DS18B20.h
+.\main_node.o: CAN.h
+.\main_node.o: CAN_defines.h
+.\main_node.o: dashboard.h
+.\main_node.o: EINT.h
+.\main_node.o: project_functions.h

@@ -1,0 +1,10 @@
+.\project_functions.o: project_functions.c
+.\project_functions.o: project_functions.h
+.\project_functions.o: types.h
+.\project_functions.o: CAN.h
+.\project_functions.o: C:\Keil_ARM\ARM\Inc\Philips\lpc21xx.h
+.\project_functions.o: CAN_defines.h
+.\project_functions.o: dashboard.h
+.\project_functions.o: LCD.h
+.\project_functions.o: delays.h
+.\project_functions.o: EINT.h
