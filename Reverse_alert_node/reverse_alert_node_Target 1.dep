@@ -1,0 +1,30 @@
+Dependencies for Project 'reverse_alert_node', Target 'Target 1': (DO NOT MODIFY !)
+F (.\Startup.s)(0x532C14EA)(--cpu ARM7TDMI --pd "__EVAL SETA 1" -g --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips--list .\startup.lst --xref -o .\startup.o --depend .\startup.d)
+F (.\adc.c)(0x6B226FAD)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips-o .\adc.o --omf_browse .\adc.crf --depend .\adc.d)
+I (adc.h)(0x6B226FAD)
+I (C:\Keil_ARM\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (types.h)(0x6B226FAE)
+I (delays.h)(0x6B226FAE)
+F (.\CAN.c)(0x6B226FAE)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips-o .\can.o --omf_browse .\can.crf --depend .\can.d)
+I (CAN.h)(0x6B226FAE)
+I (C:\Keil_ARM\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (types.h)(0x6B226FAE)
+I (CAN_Defines.h)(0x6B226FAE)
+F (.\delays.c)(0x6B226FAE)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips-o .\delays.o --omf_browse .\delays.crf --depend .\delays.d)
+I (delays.h)(0x6B226FAE)
+I (types.h)(0x6B226FAE)
+F (.\distance_sensor.c)(0x6B226FAE)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips-o .\distance_sensor.o --omf_browse .\distance_sensor.crf --depend .\distance_sensor.d)
+I (distance_sensor.h)(0x6B226FAE)
+I (types.h)(0x6B226FAE)
+I (adc.h)(0x6B226FAD)
+I (C:\Keil_ARM\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (CAN_Defines.h)(0x6B226FAE)
+I (delays.h)(0x6B226FAE)
+F (.\MAIN_REVERSE_ALERT_NODE.c)(0x6B226FAE)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips-o .\main_reverse_alert_node.o --omf_browse .\main_reverse_alert_node.crf --depend .\main_reverse_alert_node.d)
+I (C:\Keil_ARM\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (types.h)(0x6B226FAE)
+I (delays.h)(0x6B226FAE)
+I (CAN.h)(0x6B226FAE)
+I (CAN_Defines.h)(0x6B226FAE)
+I (distance_sensor.h)(0x6B226FAE)
+I (adc.h)(0x6B226FAD)

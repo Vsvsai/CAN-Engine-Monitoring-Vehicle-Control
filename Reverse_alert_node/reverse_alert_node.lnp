@@ -1,0 +1,10 @@
+--cpu ARM7TDMI
+".\startup.o"
+".\adc.o"
+".\can.o"
+".\delays.o"
+".\distance_sensor.o"
+".\main_reverse_alert_node.o"
+--ro-base 0x00000000 --entry 0x00000000 --rw-base 0x40000000 --strict --summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\reverse_alert_node.map" -o .\reverse_alert_node.axf

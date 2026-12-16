@@ -1,0 +1,24 @@
+Dependencies for Project 'window_glass_control_node', Target 'Target 1': (DO NOT MODIFY !)
+F (.\Startup.s)(0x532C14EA)(--cpu ARM7TDMI --pd "__EVAL SETA 1" -g --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips--list .\startup.lst --xref -o .\startup.o --depend .\startup.d)
+F (.\CAN.c)(0x6B226FAE)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips-o .\can.o --omf_browse .\can.crf --depend .\can.d)
+I (CAN.h)(0x6B226FAE)
+I (C:\Keil_ARM\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (types.h)(0x6B226FAF)
+I (CAN_Defines.h)(0x6B226FAE)
+F (.\delays.c)(0x6B226FAF)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips-o .\delays.o --omf_browse .\delays.crf --depend .\delays.d)
+I (delays.h)(0x6B226FAF)
+I (types.h)(0x6B226FAF)
+F (.\MAIN_WINDOW_NODE.c)(0x6B226FAF)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips-o .\main_window_node.o --omf_browse .\main_window_node.crf --depend .\main_window_node.d)
+I (C:\Keil_ARM\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (types.h)(0x6B226FAF)
+I (delays.h)(0x6B226FAF)
+I (CAN.h)(0x6B226FAE)
+I (CAN_Defines.h)(0x6B226FAE)
+I (window_control.h)(0x6B226FAF)
+F (.\window_control.c)(0x6B226FAF)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil_ARM\ARM\RV31\INC-I C:\Keil_ARM\ARM\CMSIS\Include-I C:\Keil_ARM\ARM\Inc\Philips-o .\window_control.o --omf_browse .\window_control.crf --depend .\window_control.d)
+I (window_control.h)(0x6B226FAF)
+I (C:\Keil_ARM\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (types.h)(0x6B226FAF)
+I (CAN.h)(0x6B226FAE)
+I (CAN_Defines.h)(0x6B226FAE)
+I (delays.h)(0x6B226FAF)
